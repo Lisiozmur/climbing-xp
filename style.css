@@ -219,3 +219,339 @@ select {
     color: #AAAAAA;
     font-size: 14px;
 }
+
+.licznik-xp {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 20px;
+
+    background-color: #262626;
+    border: 2px solid #FF4500;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.licznik-xp p {
+    color: #AAAAAA;
+    margin-bottom: 10px;
+}
+
+.licznik-xp h2 {
+    color: #FF4500;
+    font-size: 32px;
+}
+
+.wynik-xp.ukryty {
+    display: none;
+}
+.poziom-info {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.poziom-info strong {
+    color: #FF4500;
+}
+
+.pasek-xp {
+    width: 100%;
+    height: 14px;
+    background: #444444;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.pasek-xp-wypelnienie {
+    height: 100%;
+    width: 0%;
+    background: #FF4500;
+    border-radius: inherit;
+    transition: width 0.35s ease;
+}
+
+.licznik-xp .postep-xp {
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #BBBBBB;
+    font-size: 13px;
+}
+
+/* Dodaj te style na końcu obecnego style.css. */
+.poziom-info {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.poziom-info strong {
+    color: #FF4500;
+}
+
+.pasek-xp {
+    width: 100%;
+    height: 14px;
+    background: #444444;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.pasek-xp-wypelnienie {
+    height: 100%;
+    width: 0%;
+    background: #FF4500;
+    border-radius: inherit;
+    transition: width 0.35s ease;
+}
+
+.licznik-xp .postep-xp {
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #BBBBBB;
+    font-size: 13px;
+}
+
+.odznaki {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 30px auto;
+}
+
+.odznaki-naglowek {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.odznaki-naglowek h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #FFFFFF;
+}
+
+.odznaki-naglowek p {
+    margin: 0;
+    color: #BBBBBB;
+    font-size: 12px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.lista-odznak {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.odznaka {
+    min-width: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+    border: 1px solid #494949;
+    border-radius: 12px;
+    background: #262626;
+    opacity: 0.66;
+    box-sizing: border-box;
+}
+
+.odznaka-zdobyta {
+    opacity: 1;
+    border-color: #FF4500;
+    background: #30251F;
+}
+
+.odznaka-ikona {
+    flex: 0 0 auto;
+    width: 30px;
+    font-size: 24px;
+    line-height: 1.3;
+    filter: grayscale(1);
+}
+
+.odznaka-zdobyta .odznaka-ikona { filter: none; }
+
+.odznaka-tresc { flex: 1 1 auto; min-width: 0; }
+
+.odznaka-tresc strong {
+    display: block;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #FFFFFF;
+}
+
+.odznaka-tresc p {
+    margin: 5px 0 9px;
+    color: #CCCCCC;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.odznaka-postep {
+    display: block;
+    color: #BBBBBB;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.odznaka-zdobyta .odznaka-postep { color: #FF7A45; }
+
+.odznaka-pasek {
+    height: 5px;
+    border-radius: 999px;
+    background: #444444;
+    overflow: hidden;
+}
+
+.odznaka-wypelnienie {
+    height: 100%;
+    width: 0;
+    background: #FF4500;
+    border-radius: inherit;
+    transition: width 0.25s ease;
+}
+
+.odznaki-powiadomienie {
+    margin: 0 0 14px;
+    padding: 12px;
+    border-left: 3px solid #FF4500;
+    border-radius: 6px;
+    background: #30251F;
+    color: #FFFFFF;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.odznaki-powiadomienie.ukryty { display: none; }
+
+@media (max-width: 430px) {
+    .lista-odznak { grid-template-columns: 1fr; }
+    .odznaki-naglowek h2 { font-size: 20px; }
+}
+
+.karta-drogi .historia-akcje {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.karta-drogi .historia-edytuj,
+.karta-drogi .historia-akcje .historia-usun {
+    width: auto;
+    margin: 0;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+    white-space: nowrap;
+    border-radius: 7px;
+}
+
+.karta-drogi .historia-edytuj {
+    background: #50382D;
+    border: 1px solid #D96A38;
+    color: #FFFFFF;
+}
+.karta-drogi .historia-edytuj:hover { background: #9B401B; }
+.karta-drogi .historia-edytuj:focus-visible {
+    outline: 2px solid #FF4500;
+    outline-offset: 3px;
+}
+
+.karta-drogi .historia-edycja {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin: 8px 0 0;
+    padding: 15px 0 0;
+    border-top: 1px solid #555555;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: transparent;
+}
+
+.karta-drogi .historia-edycja-pola {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.karta-drogi .historia-edycja-pola label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #DDDDDD;
+}
+
+.karta-drogi .historia-edycja-pola input,
+.karta-drogi .historia-edycja-pola select {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 9px;
+    background: #444444;
+    border: 1px solid #666666;
+    border-radius: 7px;
+    color: #FFFFFF;
+    font-size: 14px;
+    text-align: left;
+}
+
+.karta-drogi .historia-edycja-pola :focus-visible {
+    outline: 2px solid #FF4500;
+    outline-offset: 2px;
+}
+
+.karta-drogi .historia-edycja-przyciski {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.karta-drogi .historia-edycja-przyciski button {
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.karta-drogi .historia-edycja-zapisz { background: #FF4500; color: #FFFFFF; }
+.karta-drogi .historia-edycja-anuluj {
+    background: #3D3D3D;
+    color: #EEEEEE;
+    border: 1px solid #666666;
+}
+
+@media (max-width: 430px) {
+    .karta-drogi .historia-edycja-pola { grid-template-columns: 1fr; }
+    .karta-drogi .historia-akcje { gap: 5px; }
+    .karta-drogi .historia-edytuj,
+    .karta-drogi .historia-akcje .historia-usun { padding: 6px 8px; }
+}

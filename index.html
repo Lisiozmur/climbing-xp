@@ -9,26 +9,28 @@
 <body>
     <h1>CLIMBING XP</h1>
     <p id="strt">Mój dziennik wspinaczkowy</p>
+
     <form id="formula">
         <label for="rName">Nazwa drogi</label>
         <input type="text" id="rName" name="rName" required>
 
         <fieldset>
-            <legend for="rFRA">Skala Trudności</legend>
+            <legend>Skala trudności</legend>
             <div class="scale-selector">
                 <label class="scale-option">
                     <input type="radio" id="rFRA" name="rSt" value="fr" checked>
-                        Francuska
-                    </label>
-                    <label class="scale-option">
-                        <input type="radio" id="rKUR" name="rSt" value="kurtyka">
-                        Kurtyki
-                    </label>    
+                    Francuska
+                </label>
+                <label class="scale-option">
+                    <input type="radio" id="rKUR" name="rSt" value="kurtyka">
+                    Kurtyki
+                </label>
             </div>
         </fieldset>
 
         <label for="rPrice">Wycena drogi</label>
-        <select id="rPrice" name="rPrice"></select>
+        <select id="rPrice" name="rPrice" required></select>
+
         <fieldset>
             <legend>Sposób przejścia</legend>
             <div class="radio-option">
@@ -36,7 +38,7 @@
                 <label for="rOS">OS - Onsight</label>
             </div>
             <div class="radio-option">
-                <input type="radio" id="rF" class="sposob" name="rStyle" value="Flash">
+                <input type="radio" id="rF" class="sposob" name="rStyle" value="F">
                 <label for="rF">Flash</label>
             </div>
             <div class="radio-option">
@@ -49,18 +51,48 @@
             </div>
             <div class="radio-option">
                 <input type="radio" id="rTR" class="sposob" name="rStyle" value="TR">
-                <label for="rTR">TR - Na Wędkę</label>
+                <label for="rTR">TR - Na wędkę</label>
             </div>
         </fieldset>
+
         <button id="dPi" type="submit">Dodaj przejście</button>
     </form>
+
     <div id="wynikXP" class="wynik-xp ukryty">
         <p id="wynikNazwa"></p>
         <h2 id="wynikPunkty"></h2>
         <p id="wynikSzczegoly"></p>
     </div>
+
+    <section class="licznik-xp">
+        <p>Łączne doświadczenie</p>
+        <h2 id="sumaXP">0 XP</h2>
+        <p class="poziom-info">Poziom <strong id="poziomWspinacza">1</strong></p>
+        <div id="pasekXP" class="pasek-xp" role="progressbar"
+             aria-label="Postęp do następnego poziomu"
+             aria-valuemin="0" aria-valuemax="500" aria-valuenow="0">
+            <div id="wypelnienieXP" class="pasek-xp-wypelnienie"></div>
+        </div>
+        <p id="postepXP" class="postep-xp">0 / 500 XP do następnego poziomu</p>
+    </section>
+
+    <section class="odznaki" aria-labelledby="odznakiTytul">
+        <div class="odznaki-naglowek">
+            <h2 id="odznakiTytul">Odznaki wspinacza</h2>
+            <p id="licznikOdznak">0 / 10 zdobytych</p>
+        </div>
+        <p id="noweOdznaki" class="odznaki-powiadomienie ukryty"
+           role="status" aria-live="polite"></p>
+        <ul id="listaOdznak" class="lista-odznak"></ul>
+    </section>
+
     <section class="historia">
-        <h2>Historia wspnania</h2>
+        <h2>Historia wspinania</h2>
+        <p id="komunikatHistorii" class="historia-komunikat ukryty"
+           role="status" aria-live="polite"></p>
+        <p id="pustaHistoria" class="historia-pusta" hidden>
+            Nie masz jeszcze zapisanych przejść.
+        </p>
         <ul id="listaHistorii"></ul>
     </section>
 
